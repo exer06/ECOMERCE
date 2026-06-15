@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO TÉCNICO Y META ETIQUETAS -->
+    <title>Aura | Moda y Accesorios de Alta Gama</title>
+    <meta name="description"
+        content="Descubre Aura, la boutique definitiva de moda minimalista y accesorios de diseño. Explora nuestra nueva colección.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://tudominio.com/aura">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:title" content="Aura | Colección de Temporada">
+    <meta property="og:description" content="Moda y cosmética minimalista para el día a día.">
+    <meta property="og:image" content="https://tudominio.com/aura/assets/images/hero.png">
+    <meta property="og:type" content="website">
+
+    <!-- OPTIMIZACIÓN DE RENDIMIENTO (WPO) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- CSS CRÍTICO -->
+    <style>
+        /* INICIO BLOQUE 0: CSS CRÍTICO */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-color: #faf9f6; /* Crema muy claro */
+            --text-main: #1a1a1a;
+            --text-muted: #666666;
+            --accent: #d4af37; /* Dorado sutil */
+            --border-color: #e5e5e5;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+        }
+
+        .header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(250, 249, 246, 0.95);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            z-index: 100;
+            border-bottom: 1px solid var(--border-color);
+            transition: transform 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1.25rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-decoration: none;
+            color: var(--text-main);
+            text-transform: uppercase;
+        }
+
+        .hero {
+            padding-top: 80px; /* Space for header */
+            position: relative;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero-img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+            /* No loading lazy for hero */
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(250, 249, 246, 0.3);
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+            padding: 2rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 6vw, 5rem);
+            margin: 0 0 1rem;
+            color: var(--text-main);
+            line-height: 1.1;
+        }
+        /* FIN BLOQUE 0 */
+    </style>
+
+    <!-- CSS PRINCIPAL ASÍNCRONO -->
+    <link rel="stylesheet" href="style.css" media="print" onload="this.media='all'">
+
+    <!-- DATOS ESTRUCTURADOS JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "Aura Boutique",
+      "image": "https://tudominio.com/aura/assets/images/hero.png",
+      "priceRange": "$$$"
+    }
+    </script>
+</head>
+
+<body>
+    <!-- PROTECCIÓN DE FALLOS -->
+    <noscript>
+        <div style="padding: 20px; text-align: center; background: #fee; color: #c00;">
+            Para utilizar todas las funcionalidades de este sitio web, necesitas tener JavaScript habilitado.
+        </div>
+    </noscript>
+
+    <!-- INICIO BLOQUE 1: HEADER Y NAVEGACIÓN -->
+    <header class="header" data-section="1">
+        <nav class="nav-container">
+            <div class="nav-links">
+                <a href="#new">Novedades</a>
+                <a href="#collection">Colección</a>
+                <a href="#about">Editorial</a>
+            </div>
+            <a href="#" class="logo">Aura</a>
+            <div class="nav-actions">
+                <button class="icon-btn search-toggle" aria-label="Buscar">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+                <button class="icon-btn account-toggle" aria-label="Cuenta">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </button>
+                <button class="icon-btn cart-toggle" aria-label="Carrito">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span class="cart-badge">2</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <!-- FIN BLOQUE 1 -->
+
+    <!-- COMPONENTE CARRITO LATERAL (Fuera del flujo principal) -->
+    <div class="cart-drawer-overlay"></div>
+    <aside class="cart-drawer">
+        <div class="cart-header">
+            <h3>Tu Carrito (2)</h3>
+            <button class="close-cart-btn" aria-label="Cerrar Carrito">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-item">
+                <img src="assets/images/p1.png" alt="Bolso de piel" class="cart-item-img">
+                <div class="cart-item-details">
+                    <div class="cart-item-header">
+                        <h4>Bolso de Piel Beige</h4>
+                        <button class="remove-item-btn" aria-label="Eliminar producto"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+                    </div>
+                    <p class="cart-item-price" data-price="245">€245.00</p>
+                    <div class="qty-selector">
+                        <button class="qty-btn minus">-</button><span class="qty-val">1</span><button class="qty-btn plus">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="cart-item">
+                <img src="assets/images/p3.png" alt="Perfume" class="cart-item-img">
+                <div class="cart-item-details">
+                    <div class="cart-item-header">
+                        <h4>Aura Signature Essence</h4>
+                        <button class="remove-item-btn" aria-label="Eliminar producto"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+                    </div>
+                    <p class="cart-item-price" data-price="95">€95.00</p>
+                    <div class="qty-selector">
+                        <button class="qty-btn minus">-</button><span class="qty-val">1</span><button class="qty-btn plus">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <span>€340.00</span>
+            </div>
+            <button class="btn btn-primary btn-full">Finalizar Compra</button>
+        </div>
+    </aside>
+
+    <!-- MODALES -->
+    <div class="modal-overlay" id="searchModal">
+        <div class="modal-content search-modal">
+            <button class="close-modal-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+            <h2>¿Qué estás buscando?</h2>
+            <form class="search-form">
+                <input type="text" placeholder="Buscar productos, marcas, colores..." autofocus>
+                <button type="submit" class="btn btn-primary">Buscar</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="accountModal">
+        <div class="modal-content account-modal">
+            <button class="close-modal-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+            <h2>Iniciar Sesión</h2>
+            <p>Accede a tu cuenta para gestionar tus pedidos.</p>
+            <form class="account-form">
+                <input type="email" placeholder="Correo electrónico" required>
+                <input type="password" placeholder="Contraseña" required>
+                <button type="submit" class="btn btn-primary btn-full">Entrar</button>
+                <div class="account-links">
+                    <a href="#">¿Olvidaste tu contraseña?</a>
+                    <a href="#">Crear una cuenta nueva</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <main>
+        <!-- INICIO BLOQUE 2: HERO SECTION -->
+        <section class="hero" data-section="2">
+            <img src="assets/images/hero.png" alt="Mujer con abrigo beige en espacio luminoso" class="hero-img">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Esencia Minimalista</h1>
+                <p class="hero-subtitle">Descubre la nueva colección otoño-invierno. Diseños atemporales creados para perdurar.</p>
+                <a href="#collection" class="btn btn-primary">Explorar Colección</a>
+            </div>
+        </section>
+        <!-- FIN BLOQUE 2 -->
+
+        <!-- INICIO BLOQUE 3: PRODUCTOS DESTACADOS -->
+        <section id="collection" class="section products-section" data-section="3">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Selección Exclusiva</h2>
+                    <a href="#" class="link-view-all">Ver todo</a>
+                </div>
+                
+                <div class="product-grid">
+                    <!-- Producto 1 -->
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <img src="assets/images/p1.png" alt="Bolso Piel Beige" loading="lazy" decoding="async">
+                            <div class="product-actions">
+                                <button class="btn btn-primary btn-quick-add">Añadir al Carrito</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Bolso Leather Tote</h3>
+                            <p class="price">€245.00</p>
+                        </div>
+                    </div>
+                    <!-- Producto 2 -->
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <img src="assets/images/p2.png" alt="Reloj Oro Minimalista" loading="lazy" decoding="async">
+                            <div class="product-actions">
+                                <button class="btn btn-primary btn-quick-add">Añadir al Carrito</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Reloj Chrono Gold</h3>
+                            <p class="price">€180.00</p>
+                        </div>
+                    </div>
+                    <!-- Producto 3 -->
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <img src="assets/images/p3.png" alt="Perfume Aura" loading="lazy" decoding="async">
+                            <div class="product-actions">
+                                <button class="btn btn-primary btn-quick-add">Añadir al Carrito</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Aura Signature Essence</h3>
+                            <p class="price">€95.00</p>
+                        </div>
+                    </div>
+                    <!-- Producto 4 -->
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <img src="assets/images/p4.png" alt="Gafas de sol elegantes" loading="lazy" decoding="async">
+                            <div class="product-actions">
+                                <button class="btn btn-primary btn-quick-add">Añadir al Carrito</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Gafas Solstice</h3>
+                            <p class="price">€120.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- FIN BLOQUE 3 -->
+
+        <!-- INICIO BLOQUE 4: BANNERS CATEGORÍA -->
+        <section class="section banners-section" data-section="4">
+            <div class="container">
+                <div class="banner-grid">
+                    <div class="banner-card">
+                        <div class="banner-bg" style="background-color: #e8e3d9;"></div>
+                        <div class="banner-content">
+                            <h3>Esenciales de Piel</h3>
+                            <a href="#" class="btn btn-outline">Comprar Piel</a>
+                        </div>
+                    </div>
+                    <div class="banner-card">
+                        <div class="banner-bg" style="background-color: #d1d5db;"></div>
+                        <div class="banner-content">
+                            <h3>Cuidado Personal</h3>
+                            <a href="#" class="btn btn-outline">Descubrir Belleza</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- FIN BLOQUE 4 -->
+
+        <!-- INICIO BLOQUE 5: NEWSLETTER -->
+        <section class="section newsletter-section" data-section="5">
+            <div class="container newsletter-container">
+                <h2>Únete a nuestro club</h2>
+                <p>Recibe acceso anticipado a nuevas colecciones y un 10% de descuento en tu primera orden.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <button type="submit" class="btn btn-primary">Suscribirse</button>
+                </form>
+            </div>
+        </section>
+        <!-- FIN BLOQUE 5 -->
+    </main>
+
+    <!-- INICIO BLOQUE 6: FOOTER -->
+    <footer class="footer" data-section="6">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">Aura</a>
+                <p class="footer-desc">Redefiniendo el lujo moderno a través del minimalismo y la sostenibilidad.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Comprar</h4>
+                <a href="#">Novedades</a>
+                <a href="#">Colección Mujer</a>
+                <a href="#">Accesorios</a>
+                <a href="#">Belleza</a>
+            </div>
+            <div class="footer-col">
+                <h4>Ayuda</h4>
+                <a href="#">Contacto</a>
+                <a href="#">Envíos y Devoluciones</a>
+                <a href="#">FAQ</a>
+                <a href="#">Guía de Tallas</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Términos y Condiciones</a>
+                <a href="#">Política de Privacidad</a>
+                <a href="#">Cookies</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Aura Boutique. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <!-- FIN BLOQUE 6 -->
+
+    <!-- SCRIPTS DIFERIDOS -->
+    <script src="script.js" defer></script>
+</body>
+
+</html>
